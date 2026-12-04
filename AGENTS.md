@@ -1,3 +1,17 @@
+<!-- CARLTON-STD-v2.1:START — managed by rollout-carlton-std-v2_1.sh — do not edit inside -->
+## THE CARLTON STANDARD v2.1 (effective Dec 4, 2026) — SUPERSEDES CONFLICTING TEXT BELOW (Standard §0.1)
+Base: v2.0 signed Dec 1, 2026 (SHA-256 479477d997ab122cabb074ff49662374fa9095c7f7e8a15fd11397336beb24d6) + roadmap fixes + rulings R-11..R-16. "Do the Carlton" invokes it. Anything below this block that conflicts is stale and is declared, never followed.
+- Build once at federal grade: engineer to the IL5 control baseline as a DESIGN TARGET with evidence. Only approved sentence: "Engineered to the IL5 control baseline; authorization not claimed." Never write compliant, ready, certified, authorized or approved for FedRAMP or any Impact Level.
+- Handoff standard: 95/5. 90/10, (90%) and (10%) are retired. The 5% is typed confirmations (flag flips, production migrations, charges, federal-boundary spend), signatures, Carlton's own consent, legal decisions.
+- R-11: claude-sonnet-4-6 is retired for NEW work as of Dec 1, 2026; the model string binds at T00 from a live check. Product runtime changes only by change record. Opus decides, Sonnet builds, Haiku sweeps; Opus never default.
+- R-12: deployments under an approved change record proceed on Carlton's standing pre-authorization. Flag flips, production migrations, charges and federal-boundary spend still need his typed confirmation.
+- R-13: parallel lanes each get their own worktree (internal disk), branch and lease; assembly on integration/<night>; main moves once. R-14: deletion only with proven restore inside a lane lease. R-15: batch prompt approval by hash. R-16: standing attestation XRAY-ATT-001 (BUILT / DECLARED-ABSENT / DEFERRED, cap 12 deferrals a night; eight external acts never unattended).
+- Council: TEN lenses (Architect, Commander, Signal, Navigator, Herald, Voice, Closer, Anchor, Scout, Keeper); gate is all ten CLEAR; Anchor is private, never exported. Iron Law 33: spec and prompt need council pre-approval. Iron Laws 1-35 in force.
+- Repos live at /Volumes/AlphaRepos/webproject/<repo>. ~/Desktop/webproject is dead. Worktrees on the internal disk only. us-east-1 only; no hard-coded region, account ID or partition.
+- Proof not assertion: no completion claim without command output; no number (S#, GAP, LD, PAT, mig, CHG, A-check) minted without a live scan; no deletion without recorded permission; never edit or bypass the Iron Law 30 hook; never push main; targeted git add; signed commits. Keep-awake lock held for every sprint. Timestamps UTC in records, Eastern to Carlton.
+- Confidentiality: Standard §20A.1 and Part V stay internal.
+<!-- CARLTON-STD-v2.1:END -->
+
 # AGENTS.md — largo_2026
 <!-- AGENTS.md ecosystem v1.1 — 2026-10-18 — LD-309 · LD-310 · XAS-1 -->
 This file is the canonical instruction set for EVERY AI agent and tool that works in this repository. CLAUDE.md imports this file on its first line. Platform laws live in CLAUDE.md and win any conflict with this file. Change this file only through scripts/agents-md-rollout-LD309-v1_1.sh (or its successor) so every repo moves together.
@@ -26,11 +40,3 @@ This file is the canonical instruction set for EVERY AI agent and tool that work
 
 Handoff standard: 95/5 (AI 95%, Carlton 5%). The 5% is only what a human must do: typed confirmations, signatures, consent recordings, payments, legal.
 
-<!-- CARLTON-STD-v2.0:BEGIN sha256=479477d997ab122cabb074ff49662374fa9095c7f7e8a15fd11397336beb24d6 -->
-## Engineering baseline (adopted December 1, 2026)
-- **Build to a federal-grade design target.** Controls are engineered to a high-assurance baseline as a design goal: strong cryptography, phishing-resistant sign-in, U.S.-only data residency, tenant isolation, tamper-evident audit logging, least privilege, hardened and inventoried build artifacts, and encryption with customer-managed keys where applicable.
-- **Language ceiling.** Never describe this project as compliant, ready, certified, authorized or approved for any federal framework or impact level unless an authorizing body has said so in writing. Use only: "Engineered to the IL5 control baseline; authorization not claimed," and only while current evidence supports it.
-- **Boundary.** No hard-coded region, account ID or partition; keep deployment boundaries separable.
-- **Proof, not assertion.** No completion claim without command output. No number minted without a live scan. No deletion without recorded, item-specific permission. A control block is a stop: never edit a hook or gate, never use --no-verify.
-- **Repo path.** Work from the repo's own path; never from a Desktop copy.
-<!-- CARLTON-STD-v2.0:END -->
